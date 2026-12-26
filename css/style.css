@@ -343,10 +343,23 @@ body{
     text-align:right;
 }
 
+.text-section-container a{
+    color:#6f6c42;
+}
+
 .credit-footer p{
-    color:rgba(255,255,255,0.5);
-    font-size:10px;
+    color:rgba(255,255,255,0.7);
+    font-size:12px;
     letter-spacing:0.5px;
+}
+
+.credit-footer a{
+    color:inherit;
+    text-decoration:none;
+}
+
+.credit-footer a:hover{
+    text-decoration:underline;
 }
 
 /* ======================================
