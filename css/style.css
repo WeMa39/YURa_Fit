@@ -601,6 +601,10 @@ a.course-card:hover{
     text-align:center;
 }
 
+.programs-section + .cta-section{
+    padding-top:60px;
+}
+
 .cta-section h2{
     font-size:22px;
     font-weight:600;
